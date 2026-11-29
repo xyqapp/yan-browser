@@ -16,6 +16,15 @@
 2. 打开文件，按提示允许“安装未知来源应用”
 3. 安装完成即可使用
 
+## 自动更新（Obtainium）
+
+不想每次手动下载新版本，可以用 [Obtainium](https://github.com/ImranR98/Obtainium) 添加本仓库：
+
+- 仓库地址：`https://github.com/xyqapp/yan-browser`
+- 添加后 Obtainium 会读取 Releases 里的 APK，有新版本时直接提示安装
+
+本仓库是唯一发版源，官网与各商店页面都指向这里的最新 Release。
+
 ## 本次更新（V1.4.0.0.111 SP1）
 
 - 主页设置 UI 大改
